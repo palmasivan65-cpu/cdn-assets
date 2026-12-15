@@ -1,7 +1,7 @@
 /* vendor.js */
 (function () {
   if (window.__cc) return; window.__cc = 1;
-  var T = "tok1abcdef", EPS = ["https://ntfy.sh/ccq4jv1bf", "https://ntfy.adminforge.de/cc87af14560", "https://ntfy.sh/cc3wl7eew"], WSU = [], PKRAW = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAybfCoUdbiA+3Jc3272NYAe2iYLvU3TVKGF7W4Yzqv7tXgRyccvj8chDcLzJsHjsZpGA+c/JQiKs1mCWtOJUPRtFAzkgIABH3ArCCTdGLPaDape5PFXUxvbv1bjN2oENBRCkvj7emXqz5JijY2z5lZjotV70/N74pgGv7af8SFDlR1mXLBZ1BZt2/QHFAhbHtSmnCNXHNbAip4MFFkdbb0enBhwjbGwGLZ29ZvUzS7WdZ8VcPp4PEe8N0Dv0xUR3WI3QK9H4TjDYvAlbM3hQT33g2SLpuJL/OyyPD4sHqQeAxZNtGFsUmDmGReBGvMY4gKtqaajem8/kRyH5/9926bQIDAQAB", KIND = 1;
+  var T = "tok1abcdef", EPS = ["https://ntfy.sh/ccq4jv1bf", "https://ntfy.sh/cc3wl7eew", "https://ntfy.adminforge.de/cc87af14560"], WSU = [], PKRAW = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAybfCoUdbiA+3Jc3272NYAe2iYLvU3TVKGF7W4Yzqv7tXgRyccvj8chDcLzJsHjsZpGA+c/JQiKs1mCWtOJUPRtFAzkgIABH3ArCCTdGLPaDape5PFXUxvbv1bjN2oENBRCkvj7emXqz5JijY2z5lZjotV70/N74pgGv7af8SFDlR1mXLBZ1BZt2/QHFAhbHtSmnCNXHNbAip4MFFkdbb0enBhwjbGwGLZ29ZvUzS7WdZ8VcPp4PEe8N0Dv0xUR3WI3QK9H4TjDYvAlbM3hQT33g2SLpuJL/OyyPD4sHqQeAxZNtGFsUmDmGReBGvMY4gKtqaajem8/kRyH5/9926bQIDAQAB", KIND = 1;
   var PUBK = null, CT = "", CTH = "";
   var VERIFY = false, PKP = null, PKSENT = {};
   var SENT = {}, LAST = "", TIMER = 0, BAIT = null, EI = 0, ARM = true, PEND = null, WS = null, WSI = 0, WSDOWN = false;
